@@ -18,6 +18,11 @@ Technologies Used
 * Apache PDFBox
 * Ollama
 * Qwen 2.5 (3B)
+##Project DEMO
+
+https://github.com/user-attachments/assets/b6ea3c9b-5aa7-4d09-b764-d12b0d25e38c
+
+
 
 How It Works
 
